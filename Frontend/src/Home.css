@@ -1,0 +1,97 @@
+
+.home-container {
+    min-height: 100vh;
+    background: linear-gradient(135deg, #fff0f5, #e6e6fa, #e0ffff);
+    font-family: Arial, sans-serif;
+    color: #444;
+  }
+  
+  .navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 7%;
+    background: white;
+  }
+  
+  .navbar h1 {
+    color: #e879a9;
+  }
+  
+  .nav-links {
+    display: flex;
+    gap: 25px;
+  }
+  
+  .nav-links a {
+    text-decoration: none;
+    color: #555;
+    font-weight: bold;
+  }
+  
+  .hero {
+    text-align: center;
+    padding: 90px 20px;
+  }
+  
+  .hero h1 {
+    color: #d65b91;
+    font-size: 38px;
+  }
+  
+  .hero p {
+    max-width: 650px;
+    margin: 20px auto;
+    line-height: 1.8;
+  }
+  
+  .hero-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin-top: 30px;
+  }
+  
+  .primary-btn,
+  .secondary-btn {
+    padding: 13px 28px;
+    border-radius: 25px;
+    text-decoration: none;
+    font-weight: bold;
+  }
+  
+  .primary-btn {
+    background: #e879a9;
+    color: white;
+  }
+  
+  .secondary-btn {
+    background: white;
+    color: #d65b91;
+  }
+  
+  .occasion-section {
+    text-align: center;
+    padding: 30px 20px 70px;
+  }
+  
+  .occasion-section h2 {
+    color: #d65b91;
+  }
+  
+  .occasion-cards {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+    margin-top: 30px;
+  }
+  
+  .occasion-card {
+    background: white;
+    padding: 30px;
+    width: 230px;
+    border-radius: 18px;
+    box-shadow: 0 5px 18px rgba(0,0,0,0.08);
+  }
+  

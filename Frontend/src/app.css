@@ -1,0 +1,215 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+  
+  html {
+    scroll-behavior: smooth;
+  }
+  
+  body {
+    font-family: "Segoe UI", sans-serif;
+    background: #fffafc;
+    color: #40334a;
+  }
+  
+  .navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 7%;
+    background: white;
+    flex-wrap: wrap;
+    gap: 15px;
+  }
+  
+  .logo {
+    color: #e77b9b;
+    font-size: 28px;
+    font-weight: bold;
+  }
+  
+  .nav-links {
+    display: flex;
+    gap: 25px;
+    flex-wrap: wrap;
+  }
+  
+  .nav-links a {
+    text-decoration: none;
+    color: #594b60;
+    font-weight: 600;
+  }
+  
+  .nav-links a:hover {
+    color: #e77b9b;
+  }
+  
+  .hero {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 85px 9%;
+    background: linear-gradient(120deg, #ffe6ef, #eee6ff, #e1f8ef);
+    gap: 40px;
+    flex-wrap: wrap;
+  }
+  
+  .hero-content {
+    max-width: 550px;
+  }
+  
+  .tagline {
+    color: #d66b91;
+    font-weight: bold;
+    font-size: 13px;
+  }
+  
+  .hero-content h1 {
+    font-size: clamp(38px, 5vw, 55px);
+    margin: 22px 0;
+    line-height: 1.2;
+  }
+  
+  .hero-content h1 span {
+    color: #e77b9b;
+  }
+  
+  .hero-content p {
+    font-size: 17px;
+    line-height: 1.8;
+    margin-bottom: 30px;
+  }
+  
+  .explore-btn {
+    display: inline-block;
+    background: #e77b9b;
+    color: white;
+    text-decoration: none;
+    padding: 15px 25px;
+    border-radius: 30px;
+    font-weight: bold;
+  }
+  
+  .hero-image {
+    font-size: 75px;
+    text-align: center;
+    background: white;
+    padding: 65px 40px;
+    border-radius: 30px;
+    box-shadow: 0 10px 30px #00000010;
+  }
+  
+  .hero-caption {
+    font-size: 15px;
+    color: #826d82;
+    margin-top: 20px;
+  }
+  
+  .occasions,
+  .addons {
+    padding: 70px 8%;
+    text-align: center;
+  }
+  
+  .occasions h2,
+  .addons h2 {
+    font-size: 34px;
+    color: #d66b91;
+  }
+  
+  .section-subtitle {
+    margin: 15px 0 35px;
+    color: #85768a;
+  }
+  
+  .occasion-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 25px;
+    margin-top: 35px;
+  }
+  
+  .occasion-card {
+    padding: 35px 20px;
+    border-radius: 22px;
+    transition: transform 0.3s;
+  }
+  
+  .occasion-card:hover {
+    transform: translateY(-8px);
+  }
+  
+  .occasion-emoji {
+    font-size: 55px;
+  }
+  
+  .occasion-card h3 {
+    margin: 15px 0;
+  }
+  
+  .occasion-card p {
+    color: #665b6d;
+    margin-bottom: 20px;
+  }
+  
+  .occasion-card button {
+    background: white;
+    border: none;
+    padding: 12px 22px;
+    border-radius: 25px;
+    color: #d66b91;
+    font-weight: bold;
+    cursor: pointer;
+  }
+  
+  .addon-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 25px;
+    margin-top: 35px;
+  }
+  
+  .addon-grid div {
+    background: #fff0f5;
+    padding: 30px;
+    border-radius: 20px;
+    font-size: 40px;
+  }
+  
+  .addon-grid h3 {
+    font-size: 18px;
+    margin-top: 15px;
+  }
+  
+  footer {
+    background: #493b55;
+    color: white;
+    text-align: center;
+    padding: 35px 15px;
+    line-height: 2;
+  }
+  
+  @media (max-width: 600px) {
+    .navbar {
+      justify-content: center;
+    }
+  
+    .nav-links {
+      justify-content: center;
+      gap: 15px;
+    }
+  
+    .hero {
+      padding: 55px 7%;
+      text-align: center;
+    }
+  
+    .hero-image {
+      width: 100%;
+      padding: 40px 15px;
+    }
+  }
+  

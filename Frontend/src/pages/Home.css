@@ -1,0 +1,245 @@
+
+* {
+    box-sizing: border-box;
+  }
+  
+  .home-page {
+    font-family: "Segoe UI", sans-serif;
+    color: #49364d;
+    background: #fffafd;
+    min-height: 100vh;
+  }
+  
+  .navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 7%;
+    background: white;
+    box-shadow: 0 3px 15px rgba(0,0,0,0.05);
+  }
+  
+  .brand {
+    font-size: 28px;
+    font-weight: 800;
+    color: #e85d9e;
+  }
+  
+  .brand span {
+    color: #9271d5;
+  }
+  
+  .nav-links {
+    display: flex;
+    gap: 15px;
+  }
+  
+  .nav-links button {
+    border: none;
+    background: transparent;
+    font-size: 15px;
+    cursor: pointer;
+    padding: 10px 15px;
+    color: #49364d;
+  }
+  
+  .nav-links .signup-btn {
+    background: #e85d9e;
+    color: white;
+    border-radius: 25px;
+    padding: 11px 23px;
+  }
+  
+  .hero-section {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 35px;
+    padding: 75px 9%;
+    background: linear-gradient(120deg, #ffe3ed, #eee5ff, #fff1dc);
+    min-height: 430px;
+  }
+  
+  .hero-content {
+    max-width: 560px;
+  }
+  
+  .welcome-tag {
+    background: white;
+    color: #d64f91;
+    padding: 10px 18px;
+    border-radius: 25px;
+    font-size: 14px;
+  }
+  
+  .hero-content h1 {
+    font-size: clamp(38px, 5vw, 55px);
+    line-height: 1.2;
+    margin: 25px 0;
+  }
+  
+  .hero-content h1 span {
+    color: #e85d9e;
+  }
+  
+  .hero-content p {
+    font-size: 17px;
+    line-height: 1.8;
+    color: #68576d;
+  }
+  
+  .main-btn {
+    background: #e85d9e;
+    color: white;
+    border: none;
+    padding: 16px 27px;
+    border-radius: 30px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    margin-top: 15px;
+  }
+  
+  .main-btn:hover,
+  .nav-links .signup-btn:hover {
+    background: #ce4385;
+  }
+  
+  .hero-image {
+    background: white;
+    border-radius: 30px;
+    padding: 45px 35px;
+    text-align: center;
+    box-shadow: 0 12px 35px rgba(100,60,100,0.12);
+    min-width: 280px;
+  }
+  
+  .hero-emoji {
+    font-size: 75px;
+    margin-bottom: 15px;
+  }
+  
+  .hero-image h2 {
+    color: #d64f91;
+  }
+  
+  .occasion-section {
+    padding: 65px 8%;
+    text-align: center;
+  }
+  
+  .occasion-section > h2,
+  .services-section > h2 {
+    font-size: 32px;
+    color: #8e61bd;
+  }
+  
+  .section-description {
+    color: #777;
+    margin-bottom: 35px;
+  }
+  
+  .occasion-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 22px;
+  }
+  
+  .occasion-card {
+    padding: 30px 20px;
+    border-radius: 22px;
+    transition: transform 0.3s;
+  }
+  
+  .occasion-card:hover {
+    transform: translateY(-8px);
+  }
+  
+  .occasion-emoji {
+    font-size: 50px;
+  }
+  
+  .occasion-card h3 {
+    color: #67466d;
+  }
+  
+  .occasion-card p {
+    font-size: 14px;
+    line-height: 1.6;
+    min-height: 65px;
+  }
+  
+  .occasion-card button {
+    background: white;
+    color: #d64f91;
+    border: none;
+    border-radius: 20px;
+    padding: 11px 20px;
+    cursor: pointer;
+    font-weight: bold;
+  }
+  
+  .services-section {
+    text-align: center;
+    padding: 45px 8% 70px;
+    background: #fff0f6;
+  }
+  
+  .services-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    margin-top: 30px;
+  }
+  
+  .services-grid div {
+    background: white;
+    padding: 30px;
+    border-radius: 20px;
+    font-size: 45px;
+  }
+  
+  .services-grid h3 {
+    font-size: 18px;
+    color: #76517d;
+  }
+  
+  .home-footer {
+    text-align: center;
+    padding: 30px;
+    background: #684c75;
+    color: white;
+  }
+  
+  .home-footer h2 {
+    color: #ffd6e8;
+  }
+  
+  @media (max-width: 850px) {
+    .occasion-grid {
+      grid-template-columns: repeat(2, 1fr);
+    }
+  
+    .hero-section {
+      flex-direction: column;
+      text-align: center;
+    }
+  }
+  
+  @media (max-width: 550px) {
+    .navbar {
+      flex-direction: column;
+      gap: 15px;
+    }
+  
+    .occasion-grid,
+    .services-grid {
+      grid-template-columns: 1fr;
+    }
+  
+    .hero-image {
+      min-width: 0;
+      width: 100%;
+    }
+  }
+  
