@@ -19,7 +19,7 @@ app.get("/", (req, res) => {
 app.use("/api/auth", require("./routes/authRoutes"));
 
 // Booking routes
-const bookingRoutes = require("./routes/bookingroutes");
+const bookingRoutes = require("./routes/bookingRoutes");
 app.use("/api/bookings", bookingRoutes);
 
 // MongoDB connection
