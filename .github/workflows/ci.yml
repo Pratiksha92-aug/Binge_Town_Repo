@@ -1,0 +1,40 @@
+
+name: Binge Town CI
+
+on:
+  push:
+    branches:
+      - main
+  pull_request:
+    branches:
+      - main
+
+jobs:
+  build:
+    name: Build and Validate Application
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout Repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: Frontend/package-lock.json
+
+      - name: Install Frontend Dependencies
+        run: npm ci
+        working-directory: Frontend
+
+      - name: Build React Frontend
+        run: npm run build
+        working-directory: Frontend
+
+      - name: Build Backend Docker Image
+        run: docker build -t binge-town-backend:ci ./Backend
+
+      - name: Build Frontend Docker Image
+        run: docker build -t binge-town-frontend:ci ./Frontend
